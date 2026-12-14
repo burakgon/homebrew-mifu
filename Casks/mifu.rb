@@ -1,7 +1,7 @@
 # Written by apps/desktop/scripts/publish-homebrew.sh for each release.
 cask "mifu" do
-  version "2.0.1"
-  sha256 "5de40eca8926857fe28bc66222f97b6d4967098b8ff24d6d39ea06a455b9749e"
+  version "2.0.2"
+  sha256 "8ab6abfcff3c21cd0d694fb3322238669d2ef96fe6fbaa687ac65bef46bb9ebb"
 
   url "https://mifu.ai/desktop-releases/#{version}/mifu_#{version}_universal.dmg"
   name "mifu"
